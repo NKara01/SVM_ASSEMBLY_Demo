@@ -1,0 +1,436 @@
+{
+  "svm_spec": [
+    "l2",
+    "rbf",
+    10.0,
+    1.0
+  ],
+  "svm_val_accuracy": 0.9231307477009196,
+  "head_val_accuracy": 0.9120351859256297,
+  "train_samples": 5000,
+  "tta": false,
+  "size": 64,
+  "sklearn_version": "1.7.2",
+  "search": [
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "linear",
+        0.01,
+        null
+      ],
+      "val_accuracy": 0.8932427029188325
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "linear",
+        0.1,
+        null
+      ],
+      "val_accuracy": 0.8940423830467813
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "linear",
+        1.0,
+        null
+      ],
+      "val_accuracy": 0.8773490603758497
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "linear",
+        10.0,
+        null
+      ],
+      "val_accuracy": 0.8709516193522591
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        1.0,
+        0.1
+      ],
+      "val_accuracy": 0.8267692922830868
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        1.0,
+        1.0
+      ],
+      "val_accuracy": 0.8875449820071971
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        1.0,
+        10.0
+      ],
+      "val_accuracy": 0.6908236705317873
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        10.0,
+        0.1
+      ],
+      "val_accuracy": 0.8871451419432227
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        10.0,
+        1.0
+      ],
+      "val_accuracy": 0.9013394642143143
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        10.0,
+        10.0
+      ],
+      "val_accuracy": 0.7134146341463414
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        100.0,
+        0.1
+      ],
+      "val_accuracy": 0.8899440223910435
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        100.0,
+        1.0
+      ],
+      "val_accuracy": 0.9003398640543783
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "raw",
+        "rbf",
+        100.0,
+        10.0
+      ],
+      "val_accuracy": 0.7134146341463414
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "linear",
+        0.01,
+        null
+      ],
+      "val_accuracy": 0.7346061575369852
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "linear",
+        0.1,
+        null
+      ],
+      "val_accuracy": 0.8554578168732507
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "linear",
+        1.0,
+        null
+      ],
+      "val_accuracy": 0.8904438224710116
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "linear",
+        10.0,
+        null
+      ],
+      "val_accuracy": 0.8946421431427429
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        1.0,
+        0.1
+      ],
+      "val_accuracy": 0.8227708916433427
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        1.0,
+        1.0
+      ],
+      "val_accuracy": 0.8876449420231908
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        1.0,
+        10.0
+      ],
+      "val_accuracy": 0.7518992403038784
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        10.0,
+        0.1
+      ],
+      "val_accuracy": 0.8873450619752099
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        10.0,
+        1.0
+      ],
+      "val_accuracy": 0.9020391843262695
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        10.0,
+        10.0
+      ],
+      "val_accuracy": 0.767093162734906
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        100.0,
+        0.1
+      ],
+      "val_accuracy": 0.8899440223910435
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        100.0,
+        1.0
+      ],
+      "val_accuracy": 0.9009396241503399
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "l2",
+        "rbf",
+        100.0,
+        10.0
+      ],
+      "val_accuracy": 0.767093162734906
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "linear",
+        0.01,
+        null
+      ],
+      "val_accuracy": 0.8603558576569372
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        1.0,
+        0.1
+      ],
+      "val_accuracy": 0.8255697720911636
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        1.0,
+        1.0
+      ],
+      "val_accuracy": 0.8270691723310676
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        1.0,
+        10.0
+      ],
+      "val_accuracy": 0.38534586165533785
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        10.0,
+        0.1
+      ],
+      "val_accuracy": 0.8798480607756898
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        10.0,
+        1.0
+      ],
+      "val_accuracy": 0.8412634946021591
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        10.0,
+        10.0
+      ],
+      "val_accuracy": 0.40643742502998803
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        100.0,
+        0.1
+      ],
+      "val_accuracy": 0.8765493802479009
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        100.0,
+        1.0
+      ],
+      "val_accuracy": 0.8413634546181528
+    },
+    {
+      "stage": "screen",
+      "spec": [
+        "standard",
+        "rbf",
+        100.0,
+        10.0
+      ],
+      "val_accuracy": 0.40643742502998803
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "l2",
+        "rbf",
+        10.0,
+        1.0
+      ],
+      "val_accuracy": 0.9231307477009196
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "raw",
+        "rbf",
+        10.0,
+        1.0
+      ],
+      "val_accuracy": 0.9231307477009196
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "l2",
+        "rbf",
+        100.0,
+        1.0
+      ],
+      "val_accuracy": 0.920531787285086
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "raw",
+        "rbf",
+        100.0,
+        1.0
+      ],
+      "val_accuracy": 0.9207317073170732
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "l2",
+        "linear",
+        10.0,
+        null
+      ],
+      "val_accuracy": 0.913734506197521
+    },
+    {
+      "stage": "full",
+      "spec": [
+        "raw",
+        "linear",
+        0.1,
+        null
+      ],
+      "val_accuracy": 0.9124350259896041
+    }
+  ]
+}
